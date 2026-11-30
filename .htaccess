@@ -1,6 +1,12 @@
 ErrorDocument 404 /index.html
 AddDefaultCharset UTF-8
 
+<IfModule mod_headers.c>
+    <Files "stsc_logo.webp">
+        Header set X-Robots-Tag "noindex"
+    </Files>
+</IfModule>
+
 Redirect 301 /alte-seite.html https://www.stsc.at/
 Redirect 301 /picture_library/Silvia.webp https://www.stsc.at/picture_library/silvia-christine-bors-psychotherapie-wien.webp
 
