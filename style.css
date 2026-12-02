@@ -329,7 +329,8 @@ transition: background-color 0.3s;
     text-decoration-color: #b65300;
 }
 
-.emdr-link-row {
+.emdr-link-row,
+.blog-link-row {
     display: block;
     margin-top: 10px;
 }
