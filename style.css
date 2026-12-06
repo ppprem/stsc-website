@@ -329,6 +329,16 @@ transition: background-color 0.3s;
     text-decoration-color: #b65300;
 }
 
+.register-links .register-link {
+    color: #333;
+    text-decoration-color: #777;
+    text-decoration-thickness: 1px;
+}
+
+.register-links .register-link:hover {
+    text-decoration-color: #b65300;
+}
+
 .emdr-link-row,
 .blog-link-row {
     display: block;
