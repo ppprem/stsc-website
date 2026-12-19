@@ -1,5 +1,15 @@
 [
   {
+    "generated_at": "2026-12-19T14:37:33Z",
+    "report_name": "seo_report_20261219_143733.html",
+    "counts": {
+      "total": 13,
+      "blocked": 0,
+      "live": 13,
+      "signals": 8
+    }
+  },
+  {
     "generated_at": "2026-12-19T13:53:52Z",
     "report_name": "seo_report_20261219_135352.html",
     "counts": {
@@ -182,16 +192,6 @@
   {
     "generated_at": "2026-11-25T18:37:16Z",
     "report_name": "seo_report_20261125_183716.html",
-    "counts": {
-      "total": 13,
-      "blocked": 0,
-      "live": 13,
-      "signals": 5
-    }
-  },
-  {
-    "generated_at": "2026-11-25T13:46:22Z",
-    "report_name": "seo_report_20261125_134622.html",
     "counts": {
       "total": 13,
       "blocked": 0,
