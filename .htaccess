@@ -1,5 +1,6 @@
 ErrorDocument 404 /index.html
 AddDefaultCharset UTF-8
+AddType image/webp .webp
 
 <IfModule mod_headers.c>
     <Files "stsc_logo.webp">
